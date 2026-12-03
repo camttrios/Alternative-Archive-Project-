@@ -254,7 +254,8 @@ a page (About)
 @route
 def recommend (state:State)-> Page:
     return Page(state, [
-        "Recommedn A Song!",
+        "Recommend A Song!",
+        ,
         state.submission_message,
         "Name:",
         TextBox("name"),
