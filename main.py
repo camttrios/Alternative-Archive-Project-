@@ -256,7 +256,6 @@ a page (About)
 def recommend (state:State)-> Page:
     return Page(state, [
         "Recommend A Song!",
-        ,
         state.submission_message,
         "Name:",
         TextBox("name"),
