@@ -170,7 +170,7 @@ a page (Home)
 @route
 def search (state:State)->Page:
     return Page(state,[
-        "Find Your Song!",
+        Header("Find Your Song!"),
         "Theme",
         SelectBox("theme",["Romance","Heartbreak","Rebellion","Isolation", "Self-Discovery", "Death", 
                            "Desperation", "Loss", "Redemption","Hopelessness", "Appreciation"]),
@@ -255,7 +255,7 @@ a page (About)
 @route
 def recommend (state:State)-> Page:
     return Page(state, [
-        "Recommend A Song!",
+        Header("Recommend A Song!"),
         state.submission_message,
         "Name:",
         TextBox("name"),
