@@ -13,7 +13,7 @@ set_site_information(
 )
 hide_debug_information()
 set_website_framed(False)
-set_website_style("darkfairy")
+set_website_style("magick")
 
 @dataclass
 class Song:
