@@ -14,7 +14,7 @@ set_site_information(
 hide_debug_information()
 set_website_framed(False)
 
-set_theme(dracula)
+set_website_style("dracula")
 
 @dataclass
 class Song:
@@ -256,6 +256,7 @@ a page (About)
 @route
 def recommend (state:State)-> Page:
     return Page(state, [
+        "Recommedn A Song!",
         state.submission_message,
         "Name:",
         TextBox("name"),
