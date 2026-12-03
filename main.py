@@ -306,7 +306,7 @@ a page (About)
 @route
 def recommend (state:State)-> Page:
     return Page(state, [
-        Pragraph(Header("Recommend A Song!")),
+        Paragraph(Header("Recommend A Song!")),
         state.submission_message,
         LineBreak(),
         "Name:",
