@@ -196,7 +196,7 @@ INITIAL_SONGS = [
     Song("Younger Than You", "Whirr", "Hopelessness", "Melancholic", "Shoegaze"),
     Song("Kinky Love", "Pale Saints", "Romance", "Upbeat", "Shoegaze"),
     Song("Machine Gun", "Slowdive", "Desperation", "Melancholic", "Shoegaze"),
-    Song("Chloe Dancer / Crown of Thorns", "Mother Love Bone", "Romance", "Grunge"),
+    Song("Chloe Dancer / Crown of Thorns", "Mother Love Bone", "Romance", "Slow","Grunge"),
     
     
 ]
