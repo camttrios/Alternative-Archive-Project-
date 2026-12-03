@@ -146,7 +146,6 @@ INITIAL_SONGS = [
     Song("Trying to Escape the Inevitable", "Pencey Prep","Hopelessness","Angsty","Post-Hardcore"),
     Song("The Concept", "Teenage Fanclub","Heartbreak","Upbeat","Alternative Rock"),
     Song("Gekka no Yasoukyoku", "Malice Mizer", "Death", "Upbeat", "Goth"),
-    # --- ALTERNATIVE ROCK (8 songs) ---
     Song("Creep", "Radiohead", "Isolation", "Melancholic", "Alternative Rock"),
     Song("How Soon Is Now?", "The Smiths", "Isolation", "Angsty", "Alternative Rock"),
     Song("Starlight", "Muse", "Romance", "Upbeat", "Alternative Rock"), # fixes gap
@@ -221,7 +220,7 @@ a page (Home)
 @route
 def search (state:State)->Page:
     return Page(state,[
-        Header("Find Your Song!"),
+        Paragraph(Header("Find Your Song!")),
         LineBreak(),
         "Theme",
         SelectBox("theme",["Romance","Heartbreak","Rebellion","Isolation", "Self-Discovery", "Death", 
@@ -307,9 +306,9 @@ a page (About)
 @route
 def recommend (state:State)-> Page:
     return Page(state, [
-        Header("Recommend A Song!"),
-        LineBreak(),
+        Pragraph(Header("Recommend A Song!")),
         state.submission_message,
+        LineBreak(),
         "Name:",
         TextBox("name"),
         "Artist:",
