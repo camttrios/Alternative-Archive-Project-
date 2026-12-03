@@ -14,8 +14,6 @@ set_site_information(
 hide_debug_information()
 set_website_framed(False)
 
-set_website_style("latex")
-
 @dataclass
 class Song:
     name: str
