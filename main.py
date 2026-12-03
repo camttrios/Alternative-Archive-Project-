@@ -13,6 +13,7 @@ set_site_information(
 )
 hide_debug_information()
 set_website_framed(False)
+set_website_theme("darkfairy")
 
 @dataclass
 class Song:
